@@ -4,7 +4,6 @@
 - 💞️ I’m looking to collaborate on **AI projects**, **game apps**, and **creative tech solutions**.
 - 📫 How to reach me:  
    - Twitter: [@Ar3ttw0li26627O](https://x.com/Ar3ttw0li26627O)  
-   - Email: senchuawu2@gmail.com
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: I love creating quizzes and exploring quirky facts in various fields!
 
